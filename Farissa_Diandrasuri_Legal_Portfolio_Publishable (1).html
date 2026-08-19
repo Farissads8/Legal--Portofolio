@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Farissa Diandrasuri, S.H. — Legal Staff candidate with experience in legal document review, legal due diligence, contract drafting, and regulatory research.">
+    <meta name="author" content="Farissa Diandrasuri">
+    <title>Farissa Diandrasuri, S.H. | Legal Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            600: '#102a43',
+                            700: '#0b69a3',
+                            800: '#035388',
+                            900: '#0b203a',
+                            950: '#061325',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="w-9 h-9 rounded-lg bg-navy-900 dark:bg-gold-500 text-white dark:text-navy-950 flex items-center justify-center font-serif font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+                        FD
+                    </div>
+                    <span class="font-serif font-bold text-lg tracking-tight text-navy-900 dark:text-slate-100">
+                        Farissa Diandrasuri, <span class="text-gold-600 dark:text-gold-400">S.H.</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                    <a href="#about" class="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">Tentang</a>
+                    <a href="#experience" class="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">Pengalaman</a>
+                    <a href="#projects" class="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">Proyek & Portofolio</a>
+                    <a href="#skills" class="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">Keahlian</a>
+                    <a href="#education" class="hover:text-gold-600 dark:hover:text-gold-400 transition-colors">Pendidikan</a>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-navy-900 text-white dark:bg-gold-500 dark:text-navy-950 hover:bg-navy-800 dark:hover:bg-gold-400 transition-all shadow-sm">Kontak</a>
+                </div>
+
+                <!-- Theme Toggle & Mobile Menu Btn -->
+                <div class="flex items-center gap-3">
+                    <button id="themeToggle" class="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none transition-colors" aria-label="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon text-lg dark:hidden"></i>
+                        <i class="fa-solid fa-sun text-lg hidden dark:block text-gold-400"></i>
+                    </button>
+                    
+                    <button id="mobileMenuBtn" class="md:hidden p-2 text-slate-600 dark:text-slate-300 hover:text-navy-900 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pt-2 pb-4 space-y-2">
+            <a href="#about" class="block py-2 text-slate-700 dark:text-slate-300 hover:text-gold-600">Tentang</a>
+            <a href="#experience" class="block py-2 text-slate-700 dark:text-slate-300 hover:text-gold-600">Pengalaman</a>
+            <a href="#projects" class="block py-2 text-slate-700 dark:text-slate-300 hover:text-gold-600">Proyek & Portofolio</a>
+            <a href="#skills" class="block py-2 text-slate-700 dark:text-slate-300 hover:text-gold-600">Keahlian</a>
+            <a href="#education" class="block py-2 text-slate-700 dark:text-slate-300 hover:text-gold-600">Pendidikan</a>
+            <a href="#contact" class="block py-2 text-center rounded-lg bg-navy-900 text-white dark:bg-gold-500 dark:text-navy-950 font-medium">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="relative py-20 lg:py-28 overflow-hidden bg-gradient-to-b from-slate-100 to-slate-50 dark:from-slate-900 dark:to-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-navy-900/10 text-navy-900 dark:bg-gold-500/10 dark:text-gold-400 border border-navy-900/20 dark:border-gold-500/20">
+                        <i class="fa-solid fa-scale-balanced text-sm"></i>
+                        Legal Specialist & Corporate Law Enthusiast
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+                        Farissa Diandrasuri, <span class="text-gold-600 dark:text-gold-400">S.H.</span>
+                    </h1>
+
+                    <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Lulusan <span class="font-semibold text-slate-900 dark:text-white">Sarjana Hukum Universitas Jenderal Soedirman</span> berpengalaman dalam peninjauan dokumen hukum, *legal due diligence*, penyusunan kontrak (*contract drafting*), dan riset regulasi. Memiliki pengalaman memverifikasi 40+ dokumen hukum di Kejaksaan Agung RI serta mengembangkan dokumentasi untuk penilaian risiko dan kepatuhan hukum.
+                    </p>
+
+                    <!-- Quick Info Badge -->
+                    <div class="flex flex-wrap gap-4 text-sm text-slate-600 dark:text-slate-400 pt-2">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-gold-600 dark:text-gold-400"></i>
+                            Kebon Jeruk, Jakarta Barat
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-graduation-cap text-gold-600 dark:text-gold-400"></i>
+                            IPK: 3.47 / 4.00
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-certificate text-gold-600 dark:text-gold-400"></i>
+                            Certified Legal Officer
+                        </div>
+                    </div>
+
+                    <!-- Call to Actions -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-navy-900 text-white dark:bg-gold-500 dark:text-navy-950 font-medium hover:bg-navy-800 dark:hover:bg-gold-400 transition-all shadow-md hover:shadow-lg">
+                            <i class="fa-solid fa-paper-plane"></i> Hubungi Saya
+                        </a>
+                        <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-all">
+                            <i class="fa-solid fa-folder-open"></i> Lihat Portofolio
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Card Summary -->
+                <div class="lg:col-span-4">
+                    <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl space-y-6">
+                        <div class="text-center pb-4 border-b border-slate-100 dark:border-slate-800">
+                            <div class="w-24 h-24 mx-auto rounded-full bg-gradient-to-tr from-navy-900 to-navy-700 dark:from-gold-500 dark:to-gold-600 text-white dark:text-navy-950 flex items-center justify-center font-serif text-3xl font-bold shadow-lg mb-4">
+                                FD
+                            </div>
+                            <h3 class="font-serif font-bold text-xl text-slate-900 dark:text-white">Farissa Diandrasuri</h3>
+                            <p class="text-sm text-gold-600 dark:text-gold-400 font-medium">Legal Staff Candidate</p>
+                        </div>
+
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                <span class="text-slate-500 dark:text-slate-400">Spesialisasi</span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200">Legal & Corporate</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                <span class="text-slate-500 dark:text-slate-400">Pengalaman</span>
+                                <span class="font-medium text-slate-800 dark:text-slate-200">Kejaksaan Agung RI</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                <span class="text-slate-500 dark:text-slate-400">Dokumen Diverifikasi</span>
+                                <span class="font-semibold text-emerald-600 dark:text-emerald-400">40+ Berkas</span>
+                            </div>
+                        </div>
+
+                        <!-- Direct Contact List -->
+                        <div class="space-y-2 pt-2">
+                            <a href="mailto:farissadiandrasuri81002@gmail.com" class="flex items-center gap-3 p-2.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors text-slate-700 dark:text-slate-300">
+                                <i class="fa-solid fa-envelope text-gold-600 dark:text-gold-400 text-base"></i>
+                                <span class="truncate">farissadiandrasuri81002@gmail.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/farissadiandra/" target="_blank" rel="noopener" class="flex items-center gap-3 p-2.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors text-slate-700 dark:text-slate-300">
+                                <i class="fa-brands fa-linkedin text-blue-600 text-base"></i>
+                                <span>https://www.linkedin.com/in/farissadiandra/</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stat Highlight Banner -->
+    <section class="border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="space-y-1">
+                    <p class="text-3xl font-bold text-navy-900 dark:text-gold-400 font-serif">40+</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">Dokumen Hukum Direview</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl font-bold text-navy-900 dark:text-gold-400 font-serif">3.47</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">IPK Sarjana Hukum</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl font-bold text-navy-900 dark:text-gold-400 font-serif">2+</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">Sertifikasi Legal</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-3xl font-bold text-navy-900 dark:text-gold-400 font-serif">100%</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-wider font-semibold">Kepatuhan Regulasi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs font-semibold uppercase tracking-widest text-gold-600 dark:text-gold-400">Pengalaman Profesional</h2>
+                <p class="text-3xl font-serif font-bold text-slate-900 dark:text-white">Pengalaman Magang & Kerja</p>
+                <div class="w-12 h-1 bg-gold-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto relative pl-6 border-l-2 border-slate-200 dark:border-slate-800 space-y-12">
+                <!-- Kejaksaan Agung RI -->
+                <div class="relative group">
+                    <!-- Dot Marker -->
+                    <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-navy-900 dark:bg-gold-500 border-4 border-slate-50 dark:border-slate-950 group-hover:scale-125 transition-transform"></div>
+                    
+                    <div class="bg-white dark:bg-slate-900 p-6 sm:p-8 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
+                            <div>
+                                <span class="px-2.5 py-0.5 rounded text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-400 mb-2 inline-block">Instansi Pemerintah</span>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-white">Legal Intern</h3>
+                                <p class="text-gold-600 dark:text-gold-400 font-medium">Kejaksaan Agung Republik Indonesia</p>
+                            </div>
+                            <span class="text-xs font-semibold text-slate-500 bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full">
+                                <i class="fa-regular fa-calendar mr-1"></i> Feb 2024
+                            </span>
+                        </div>
+
+                        <ul class="space-y-3 text-slate-600 dark:text-slate-300 text-sm">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-gold-600 dark:text-gold-400 text-xs mt-1"></i>
+                                <span>Meninjau dan mengorganisir **40+ dokumen hukum** di Kejaksaan Agung RI, memastikan kelengkapan, akurasi, serta kesesuaian dengan ketentuan perundang-undangan.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-gold-600 dark:text-gold-400 text-xs mt-1"></i>
+                                <span>Berkoordinasi dengan unit terkait untuk mengumpulkan dan memverifikasi dokumen pendukung legal dan administratif.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-gold-600 dark:text-gold-400 text-xs mt-1"></i>
+                                <span>Mendukung pengelolaan dan dokumentasi legal yang terstruktur untuk memudahkan verifikasi formal dan kebutuhan administrasi.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Portfolio Case Studies -->
+    <section id="projects" class="py-20 bg-slate-100 dark:bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <h2 class="text-xs font-semibold uppercase tracking-widest text-gold-600 dark:text-gold-400">Portofolio & Project Showcase</h2>
+                <p class="text-3xl font-serif font-bold text-slate-900 dark:text-white">Studi Kasus & Legal Training Projects</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Klik proyek di bawah ini untuk melihat detail analisis hukum dan hasil penyusunan draft.</p>
+                <div class="w-12 h-1 bg-gold-500 mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Project 1: Share Acquisition Agreement -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl transition-all overflow-hidden flex flex-col group">
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">
+                                    Contract Drafting
+                                </span>
+                                <span class="text-xs text-slate-400">Mei 2026</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold font-serif text-slate-900 dark:text-white group-hover:text-gold-600 transition-colors">
+                                Share Acquisition Agreement (Perjanjian Akuisisi Saham)
+                            </h3>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Menyusun draf Perjanjian Akuisisi Saham dalam skenario akuisisi kompleks yang melibatkan isu izin lingkungan yang kedaluwarsa, potensi sengketa pemasok, kewajiban pajak tertunggak, dan aset tanah belum bersertifikat.
+                            </p>
+
+                            <!-- Key Risk Points Solved -->
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 space-y-2 border border-slate-100 dark:border-slate-800">
+                                <p class="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">Mitigasi Risiko Utama Dalam Draf:</p>
+                                <div class="grid grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-400">
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-leaf text-emerald-500"></i> Izin Lingkungan
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-gavel text-amber-500"></i> Sengketa Pemasok
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-file-invoice-dollar text-red-500"></i> Utang Pajak
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-map-location-dot text-indigo-500"></i> Sertifikasi Tanah
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openModal('modal-saa')" class="w-full py-3 rounded-lg bg-slate-900 dark:bg-gold-500 text-white dark:text-navy-950 font-medium text-sm flex items-center justify-center gap-2 hover:bg-slate-800 dark:hover:bg-gold-400 transition-colors">
+                            <i class="fa-solid fa-eye"></i> Lihat Detail Studi Kasus & Draf
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Legal Due Diligence Checklist -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl transition-all overflow-hidden flex flex-col group">
+                    <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300">
+                                    Legal Compliance & Audit
+                                </span>
+                                <span class="text-xs text-slate-400">Mei 2026</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold font-serif text-slate-900 dark:text-white group-hover:text-gold-600 transition-colors">
+                                Legal Due Diligence Checklist Development
+                            </h3>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Merancang dan mengorganisasi kerangka kerja *Checklist Legal Due Diligence* komprehensif untuk mendukung peninjauan dokumen terstruktur, penilaian kepatuhan hukum, serta identifikasi celah regulasi.
+                            </p>
+
+                            <!-- Key Scope Points -->
+                            <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 space-y-2 border border-slate-100 dark:border-slate-800">
+                                <p class="text-xs font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">Cakupan Pemeriksaan LDD:</p>
+                                <div class="grid grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-400">
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-building text-blue-500"></i> Korporasi & Izin
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-file-contract text-emerald-500"></i> Kontrak & Komitmen
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-users text-amber-500"></i> Ketenagakerjaan
+                                    </div>
+                                    <div class="flex items-center gap-1.5">
+                                        <i class="fa-solid fa-shield-halved text-purple-500"></i> Manajemen Risiko
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button onclick="openModal('modal-ldd')" class="w-full py-3 rounded-lg bg-slate-900 dark:bg-gold-500 text-white dark:text-navy-950 font-medium text-sm flex items-center justify-center gap-2 hover:bg-slate-800 dark:hover:bg-gold-400 transition-colors">
+                            <i class="fa-solid fa-eye"></i> Lihat Stuktur Checklist & Metodologi
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs font-semibold uppercase tracking-widest text-gold-600 dark:text-gold-400">Kompetensi & Keahlian</h2>
+                <p class="text-3xl font-serif font-bold text-slate-900 dark:text-white">Kemampuan Teknis & Interpersonal</p>
+                <div class="w-12 h-1 bg-gold-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Hard Skills / Legal Technical -->
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900/10 dark:bg-gold-500/10 text-navy-900 dark:text-gold-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Legal Technical Skills</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                        <li class="flex items-center justify-between">
+                            <span>Legal Document Review</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">Advanced</span>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Legal Due Diligence (LDD)</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">Advanced</span>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Contract Drafting</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">Competent</span>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Regulatory Research</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800">Advanced</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Legal Focus Areas -->
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900/10 dark:bg-gold-500/10 text-navy-900 dark:text-gold-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Bidang Hukum Utam</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                        <li class="flex items-center justify-between">
+                            <span>Hukum Perusahaan (Corporate Law)</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Kepatuhan Regulasi (Compliance)</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Izin Lingkungan & Pertanahan</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Administrasi & Legal Review</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills & Tools -->
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900/10 dark:bg-gold-500/10 text-navy-900 dark:text-gold-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white">Soft Skills & Tools</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                        <li class="flex items-center justify-between">
+                            <span>Analytical Thinking</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Communication & Coordination</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Teamwork & Problem Solving</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <span>Microsoft Office Suite</span>
+                            <i class="fa-solid fa-check text-emerald-500 text-xs"></i>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education, Certifications & Organizations Section -->
+    <section id="education" class="py-20 bg-slate-100 dark:bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                
+                <!-- Education & Certifications -->
+                <div class="space-y-8">
+                    <div class="space-y-2">
+                        <h2 class="text-xs font-semibold uppercase tracking-widest text-gold-600 dark:text-gold-400">Latar Belakang</h2>
+                        <h3 class="text-2xl font-serif font-bold text-slate-900 dark:text-white">Pendidikan & Sertifikasi</h3>
+                    </div>
+
+                    <!-- Education Card -->
+                    <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-lg text-slate-900 dark:text-white">Universitas Jenderal Soedirman</h4>
+                                <p class="text-sm font-medium text-gold-600 dark:text-gold-400">Sarjana Hukum (S.H.)</p>
+                            </div>
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full">
+                                Jul 2021 – Nov 2025
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-2 pt-2 text-sm font-medium text-slate-700 dark:text-slate-300">
+                            <span class="px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 font-bold text-xs">
+                                IPK: 3.47 / 4.00
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Certifications Cards -->
+                    <div class="space-y-4">
+                        <h4 class="font-bold text-sm text-slate-500 uppercase tracking-wider">Sertifikasi Legal:</h4>
+                        
+                        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-600 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-sm text-slate-900 dark:text-white">Certified Legal Officer</p>
+                                    <p class="text-xs text-slate-500">Legal Officer Training.com</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">2026</span>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-gold-500/10 text-gold-600 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-sm text-slate-900 dark:text-white">Legal Due Diligence Course</p>
+                                    <p class="text-xs text-slate-500">BrightMinds Legal</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organization Experience -->
+                <div class="space-y-8">
+                    <div class="space-y-2">
+                        <h2 class="text-xs font-semibold uppercase tracking-widest text-gold-600 dark:text-gold-400">Kepemimpinan</h2>
+                        <h3 class="text-2xl font-serif font-bold text-slate-900 dark:text-white">Pengalaman Organisasi</h3>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-lg text-slate-900 dark:text-white">Staff Divisi Kementerian Dalam Negeri</h4>
+                                <p class="text-sm font-medium text-gold-600 dark:text-gold-400">BEM Fakultas Hukum Universitas Jenderal Soedirman</p>
+                            </div>
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 dark:bg-slate-800 px-3 py-1 rounded-full">
+                                Mar 2022 – Jan 2023
+                            </span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-600 dark:text-gold-400 text-xs mt-1"></i>
+                                <span>Mengondisikan pelaksanaan Pemilihan Umum Mahasiswa bersama **7 organisasi mahasiswa**, mengelola koordinasi administratif, serta memastikan kepatuhan regulasi internal.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gold-600 dark:text-gold-400 text-xs mt-1"></i>
+                                <span>Meninjau dan menganalisis peraturan internal serta berkontribusi dalam revisi Konstitusi BEM, mendukung tata kelola organisasi (*organizational governance*).</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="p-8 sm:p-12 rounded-3xl bg-navy-900 text-white dark:bg-slate-900 dark:border dark:border-slate-800 shadow-2xl relative overflow-hidden">
+                <div class="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-gold-500/20 text-gold-400 border border-gold-500/30">
+                            Mari Bekerja Sama
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold leading-tight">
+                            Siap Mengkontribusikan Keahlian Legal Untuk Perusahaan Anda
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base">
+                            Saya terbuka untuk posisi **Legal Staff / Legal Officer / Compliance Officer**. Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="p-4 rounded-xl bg-white/10 backdrop-blur-md border border-white/10 space-y-3">
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-slate-300"><i class="fa-solid fa-envelope mr-2 text-gold-400"></i>Email:</span>
+                                <button onclick="copyToClipboard('farissadiandrasuri81002@gmail.com', 'email')" class="text-xs text-gold-400 hover:underline">
+                                    <span id="copy-email-text">Salin</span>
+                                </button>
+                            </div>
+                            <p class="font-medium text-xs sm:text-sm text-slate-100 select-all">farissadiandrasuri81002@gmail.com</p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-white/10 backdrop-blur-md border border-white/10 space-y-3">
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-slate-300"><i class="fa-solid fa-phone mr-2 text-gold-400"></i>Telepon / WA:</span>
+                                <button onclick="copyToClipboard('+6281807081002', 'phone')" class="text-xs text-gold-400 hover:underline">
+                                    <span id="copy-phone-text">Salin</span>
+                                </button>
+                            </div>
+                            <p class="font-medium text-xs sm:text-sm text-slate-100 select-all">+62 818-0708-1002</p>
+                        </div>
+
+                        <a href="https://www.linkedin.com/in/farissadiandra/" target="_blank" rel="noopener" class="w-full py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-center block transition-colors">
+                            <i class="fa-brands fa-linkedin mr-2"></i> Kunjungi LinkedIn Profil
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>© 2026 Farissa Diandrasuri, S.H. All rights reserved.</p>
+            <p class="mt-1">Kebon Jeruk, Jakarta Barat, 11550</p>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Share Acquisition Agreement Detail -->
+    <div id="modal-saa" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full p-6 sm:p-8 space-y-6 relative max-h-[90vh] overflow-y-auto shadow-2xl">
+            <button onclick="closeModal('modal-saa')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="space-y-2 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <span class="px-2.5 py-1 rounded text-xs font-semibold bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">
+                    Case Study Analysis
+                </span>
+                <h3 class="text-2xl font-serif font-bold text-slate-900 dark:text-white">
+                    Share Acquisition Agreement (Perjanjian Akuisisi Saham)
+                </h3>
+                <p class="text-xs text-slate-500">Legal Training Project • Mei 2026</p>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300">
+                <h4 class="font-bold text-slate-900 dark:text-white text-base">Deskripsi Kasus & Problem Statement:</h4>
+                <p>
+                    Draf perjanjian dirancang berdasarkan skenario komprehensif di mana Perusahaan Target memiliki sejumlah isu kepatuhan dan kewajiban hukum tersembunyi yang berisiko merugikan pihak pembeli (*buyer*).
+                </p>
+
+                <h4 class="font-bold text-slate-900 dark:text-white text-base">Isu Hukum Utama & Klausa Mitigasi Draf:</h4>
+                
+                <div class="space-y-3">
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">1. Izin Lingkungan Kedaluwarsa</p>
+                        <p class="mt-1 text-xs">Penyusunan klausa *Conditions Precedent* (Syarat Tangguh) yang mengharuskan Penjual menyelesaikan perpanjangan izin lingkungan sebelum transaksi efektif, serta klausa *Indemnity* jika ada sanksi administratif.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">2. Sengketa Pemasok</p>
+                        <p class="mt-1 text-xs">Pencantuman *Representation & Warranties* (Pernyataan & Jaminan) mengenai tidak adanya klaim atau gugatan hukum yang mengancam operasional dari pihak ketiga/pemasok.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">3. Utang Pajak Tertunggak</p>
+                        <p class="mt-1 text-xs">Ketentuan penahanan sebagian dana transaksi (*Escrow Account* / pemotongan harga akuisisi) sampai kewajiban pajak diselesaikan sepenuhnya oleh Penjual.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">4. Aset Tanah Belum Bersertifikat</p>
+                        <p class="mt-1 text-xs">Kewajiban Penjual untuk memfasilitasi legalisasi dan pendaftaran sertifikasi tanah ke BPN dengan komitmen batas waktu yang mengikat.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-end">
+                <button onclick="closeModal('modal-saa')" class="px-5 py-2 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium hover:bg-slate-300 dark:hover:bg-slate-700">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Legal Due Diligence Detail -->
+    <div id="modal-ldd" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full p-6 sm:p-8 space-y-6 relative max-h-[90vh] overflow-y-auto shadow-2xl">
+            <button onclick="closeModal('modal-ldd')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-white text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="space-y-2 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <span class="px-2.5 py-1 rounded text-xs font-semibold bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300">
+                    Framework & Methodology
+                </span>
+                <h3 class="text-2xl font-serif font-bold text-slate-900 dark:text-white">
+                    Legal Due Diligence Checklist Development
+                </h3>
+                <p class="text-xs text-slate-500">Legal Training Project • Mei 2026</p>
+            </div>
+
+            <div class="space-y-4 text-sm text-slate-600 dark:text-slate-300">
+                <h4 class="font-bold text-slate-900 dark:text-white text-base">Struktur Matriks LDD Checklist:</h4>
+                <p>
+                    Proyek ini menghasilkan matriks verifikasi terstruktur yang dirancang untuk mempercepat proses pemeriksaan aspek hukum perusahaan secara teliti dan akurat.
+                </p>
+
+                <div class="space-y-3">
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">A. Dokumen Legality Korporasi</p>
+                        <p class="mt-1 text-xs">Pemeriksaan Akta Pendirian, Perubahan Anggaran Dasar, Pengesahan Kemenkumham, NIB, KBLI, serta susunan Direksi dan Dewan Komisaris.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">B. Perizinan & Kepatuhan Lingkungan</p>
+                        <p class="mt-1 text-xs">Pemeriksaan AMDAL/UKL-UPL, Peretujuan Lingkungan, Izin Operasional, PBG/IMB, serta masa berlaku dokumen perizinan teknis.</p>
+                    </div>
+
+                    <div class="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+                        <p class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wide">C. Perjanjian Material & Sengketa</p>
+                        <p class="mt-1 text-xs">Verifikasi perjanjian dengan pihak ketiga (pemasok, bank, mitra), pasal *Change of Control*, hak tanggungan, dan riwayat sengketa pengadilan/arbitrase.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-end">
+                <button onclick="closeModal('modal-ldd')" class="px-5 py-2 rounded-lg bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium hover:bg-slate-300 dark:hover:bg-slate-700">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Theme Toggle Logic
+        const themeToggleBtn = document.getElementById('themeToggle');
+        
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        });
+
+        // Mobile Menu Logic
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Modal Logic
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Copy to clipboard helper
+        function copyToClipboard(text, target) {
+            navigator.clipboard.writeText(text).then(() => {
+                const textElem = document.getElementById(`copy-${target}-text`);
+                if (textElem) {
+                    const original = textElem.innerText;
+                    textElem.innerText = 'Tersalin!';
+                    textElem.classList.add('text-emerald-400');
+                    setTimeout(() => {
+                        textElem.innerText = original;
+                        textElem.classList.remove('text-emerald-400');
+                    }, 2000);
+                }
+            });
+        }
+    </script>
+</body>
+</html>
